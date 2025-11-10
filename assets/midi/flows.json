@@ -1,0 +1,34 @@
+[
+  {
+    "id": "flow_beginner_1",
+    "name": "Beginner Morning Routine",
+    "description": "A gentle 10-minute morning warmup routine for beginners",
+    "exerciseIds": ["warmup_1", "breathing_1", "scales_1"],
+    "estimatedDurationMinutes": 10,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "flow_intermediate_1",
+    "name": "Intermediate Practice Session",
+    "description": "Comprehensive 20-minute practice for intermediate singers",
+    "exerciseIds": ["warmup_1", "scales_1", "intervals_1", "breathing_1"],
+    "estimatedDurationMinutes": 20,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "flow_advanced_1",
+    "name": "Advanced Vocal Workout",
+    "description": "Intensive 30-minute session for advanced vocalists",
+    "exerciseIds": ["warmup_1", "breathing_1", "scales_1", "intervals_1", "agility_1"],
+    "estimatedDurationMinutes": 30,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "flow_quick_1",
+    "name": "Quick 5-Minute Warmup",
+    "description": "Fast warmup for when you're short on time",
+    "exerciseIds": ["warmup_1"],
+    "estimatedDurationMinutes": 5,
+    "difficulty": "beginner"
+  }
+]

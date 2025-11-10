@@ -1,0 +1,62 @@
+[
+  {
+    "id": "warmup_1",
+    "name": "Lip Trill Warmup",
+    "description": "Gentle lip trills to warm up the voice",
+    "instructions": "Relax your lips and blow air through them to create a 'brrrr' sound. Follow the ascending and descending scale.",
+    "midiFilePath": "assets/midi/warmup_lip_trill.mid",
+    "durationSeconds": 120,
+    "difficulty": "beginner",
+    "category": "warmup",
+    "defaultTempo": 80,
+    "defaultKey": 0
+  },
+  {
+    "id": "scales_1",
+    "name": "Major Scale",
+    "description": "Basic major scale exercise",
+    "instructions": "Sing 'Ah' on each note of the ascending and descending C major scale. Focus on maintaining consistent tone.",
+    "midiFilePath": "assets/midi/scale_major.mid",
+    "durationSeconds": 90,
+    "difficulty": "beginner",
+    "category": "scales",
+    "defaultTempo": 100,
+    "defaultKey": 0
+  },
+  {
+    "id": "breathing_1",
+    "name": "Breath Control",
+    "description": "Sustained note breathing exercise",
+    "instructions": "Take a deep breath and sustain the note for as long as possible. Focus on steady airflow.",
+    "midiFilePath": "assets/midi/breathing_sustained.mid",
+    "durationSeconds": 180,
+    "difficulty": "intermediate",
+    "category": "breathing",
+    "defaultTempo": 60,
+    "defaultKey": 0
+  },
+  {
+    "id": "intervals_1",
+    "name": "Perfect Fifths",
+    "description": "Practice singing perfect fifth intervals",
+    "instructions": "Sing each pair of notes, focusing on accurate pitch jumps. Use 'Ah' or 'Oh' vowel sounds.",
+    "midiFilePath": "assets/midi/intervals_fifths.mid",
+    "durationSeconds": 150,
+    "difficulty": "intermediate",
+    "category": "intervals",
+    "defaultTempo": 90,
+    "defaultKey": 0
+  },
+  {
+    "id": "agility_1",
+    "name": "Fast Runs",
+    "description": "Rapid scale passages for vocal agility",
+    "instructions": "Sing rapid ascending and descending runs. Use light articulation like 'La-la-la'.",
+    "midiFilePath": "assets/midi/agility_runs.mid",
+    "durationSeconds": 120,
+    "difficulty": "advanced",
+    "category": "agility",
+    "defaultTempo": 120,
+    "defaultKey": 0
+  }
+]
